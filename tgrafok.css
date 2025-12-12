@@ -36,8 +36,7 @@ h3 {
 .kerdeskep {
   float: left;
   margin-right: 20px;
-  width: 400px;
-  height: 150px;
+  width: 222px;
 }
 
 a {
@@ -51,4 +50,11 @@ a {
 .kuratowski-link {
   font-weight: bold; 
   text-decoration: none;
+}
+
+.k1-4-k5-8 {
+  float: left;
+  margin-right: 20px;
+  width: 400px;
+  height: 150px;
 }
